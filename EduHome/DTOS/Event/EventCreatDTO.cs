@@ -1,0 +1,11 @@
+﻿namespace EduHome.DTOS.Event
+{
+    public class EventCreatDTO
+    {
+        public IFormFile Image { get; set; }
+        public string Location { get; set; }
+        public string Title { get; set; }
+        public string Desc { get; set; }
+
+    }
+}
