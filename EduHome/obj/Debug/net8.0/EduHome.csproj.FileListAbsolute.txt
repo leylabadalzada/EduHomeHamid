@@ -276,3 +276,8 @@ D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\obj\Debug\net8.0\s
 D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\obj\Debug\net8.0\EduHome.csproj.Up2Date
 D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\obj\Debug\net8.0\EduHome.genruntimeconfig.cache
 D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\obj\Debug\net8.0\ref\EduHome.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\bin\Debug\net8.0\MailKit.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\bin\Debug\net8.0\MimeKit.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll

@@ -1,9 +1,11 @@
 ﻿using EduHome.Models;
+using EduHome.Models.BaseModels;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
 namespace EduHome.Data
 {
-    public class AppDbContext : DbContext
+    public class AppDbContext : IdentityDbContext
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
@@ -18,5 +20,14 @@ namespace EduHome.Data
         public DbSet<Tag> Tags { get; set; }
         public DbSet<Teacher> Teachers { get; set; }
 
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
+            builder.Entity<BaseUser>()
+                .HasDiscriminator<string>("Discriminator")
+                .HasValue<Admin>("Admin")
+                .HasValue<AppUser>("User");
+
+            base.OnModelCreating(builder);
+        }
     }
 }

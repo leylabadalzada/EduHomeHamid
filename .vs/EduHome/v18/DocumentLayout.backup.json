@@ -3,8 +3,110 @@
   "WorkspaceRootPath": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\implaments\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\implaments\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\interfaces\\iotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\interfaces\\iotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\implaments\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\email\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\email\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\interfaces\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\interfaces\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\appuser\\appusergetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\appuser\\appusergetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\appuser\\appuserregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\appuser\\appuserregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\validations\\appuser\\appuserregisterdtovalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\validations\\appuser\\appuserregisterdtovalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\implaments\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Services\\RoleService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\implaments\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\role\\rolegetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\role\\rolegetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\models\\basemodels\\baseuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\models\\basemodels\\baseuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260629100311_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EduHome\\Migrations\\20260629100311_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Contexts\\DendClubDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260629095211_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EduHome\\Migrations\\20260629095211_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\course\\coursegetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,10 +115,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\course\\courseupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\course\\courseupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\course\\coursecreatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,16 +137,8 @@
       "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\enums\\viewtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\migrations\\20260627081622_postgre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\migrations\\20260627081622_postgre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260627081342_postgre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -77,10 +167,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\category\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\category\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\dtos\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|d:\\programming\\teaching\\codeacademy\\practices\\eduhome\\eduhome\\services\\implaments\\sliderservive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -114,63 +200,193 @@
       "DocumentGroups": [
         {
           "DockedHeight": 82,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CourseUpdateDTO.cs",
-              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
-              "RelativeDocumentMoniker": "EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
-              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
-              "RelativeToolTip": "EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T08:50:34.509Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CourseGetDTO.cs",
-              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseGetDTO.cs",
-              "RelativeDocumentMoniker": "EduHome\\DTOS\\Course\\CourseGetDTO.cs",
-              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseGetDTO.cs",
-              "RelativeToolTip": "EduHome\\DTOS\\Course\\CourseGetDTO.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBAAAABLAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T08:48:03.146Z",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\appsettings.json",
+              "RelativeDocumentMoniker": "EduHome\\appsettings.json",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\appsettings.json",
+              "RelativeToolTip": "EduHome\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-27T08:10:20.241Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EduHome\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EduHome\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwBUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:08:01.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\AccountService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\AccountService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\AccountService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Implaments\\AccountService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwFwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:08:36.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OtpService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\OtpService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\OtpService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\OtpService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Implaments\\OtpService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:34:16.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOtpService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IOtpService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Interfaces\\IOtpService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IOtpService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Interfaces\\IOtpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:36:13.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Program.cs",
+              "RelativeDocumentMoniker": "EduHome\\Program.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Program.cs",
+              "RelativeToolTip": "EduHome\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T08:12:09.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Interfaces\\IEmailService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:20:56.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\EmailService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\EmailService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\EmailService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Implaments\\EmailService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwCMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:21:30.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailSetting.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Email\\EmailSetting.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\Email\\EmailSetting.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Email\\EmailSetting.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\Email\\EmailSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:23:46.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppUserGetDto.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\AppUser\\AppUserGetDto.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\AppUser\\AppUserGetDto.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\AppUser\\AppUserGetDto.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\AppUser\\AppUserGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:09:05.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAccountService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IAccountService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Interfaces\\IAccountService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IAccountService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Interfaces\\IAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:08:23.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppUserRegisterDto.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\AppUser\\AppUserRegisterDto.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\AppUser\\AppUserRegisterDto.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\AppUser\\AppUserRegisterDto.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\AppUser\\AppUserRegisterDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:45:21.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppUserRegisterDtoValidation.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Validations\\AppUser\\AppUserRegisterDtoValidation.cs",
+              "RelativeDocumentMoniker": "EduHome\\Validations\\AppUser\\AppUserRegisterDtoValidation.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Validations\\AppUser\\AppUserRegisterDtoValidation.cs",
+              "RelativeToolTip": "EduHome\\Validations\\AppUser\\AppUserRegisterDtoValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:47:38.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "CourseService.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\CourseService.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\CourseService.cs",
-              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\CourseService.cs*",
-              "RelativeToolTip": "EduHome\\Services\\Implaments\\CourseService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAAAsAAAAAAAAAA==",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\CourseService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Implaments\\CourseService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-27T08:44:46.482Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CourseCreatDTO.cs",
-              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
-              "RelativeDocumentMoniker": "EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
-              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
-              "RelativeToolTip": "EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T08:44:24.386Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 14,
               "Title": "CoursesController.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\CoursesController.cs",
               "RelativeDocumentMoniker": "EduHome\\Controllers\\CoursesController.cs",
@@ -183,7 +399,202 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "EduHome\\Controllers\\RolesController.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "EduHome\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:14:08.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "D:\\Programming\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Services\\RoleService.cs",
+              "ToolTip": "D:\\Programming\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Services\\RoleService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Services\\RoleService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:19:52.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RoleGetDto.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Role\\RoleGetDto.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\Role\\RoleGetDto.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Role\\RoleGetDto.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\Role\\RoleGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:17:51.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IRoleService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Interfaces\\IRoleService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\IRoleService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Interfaces\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:09:52.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\RoleService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\RoleService.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\RoleService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Implaments\\RoleService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwDYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:09:36.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260629100311_identity.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260629100311_identity.cs",
+              "RelativeDocumentMoniker": "EduHome\\Migrations\\20260629100311_identity.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260629100311_identity.cs",
+              "RelativeToolTip": "EduHome\\Migrations\\20260629100311_identity.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:03:12.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EduHome\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EduHome\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:51:09.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "EduHome\\Models\\Admin.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Models\\Admin.cs",
+              "RelativeToolTip": "EduHome\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:43:48.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "EduHome\\Models\\AppUser.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Models\\AppUser.cs",
+              "RelativeToolTip": "EduHome\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:42:57.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseUser.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Models\\BaseModels\\BaseUser.cs",
+              "RelativeDocumentMoniker": "EduHome\\Models\\BaseModels\\BaseUser.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Models\\BaseModels\\BaseUser.cs",
+              "RelativeToolTip": "EduHome\\Models\\BaseModels\\BaseUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:47:32.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DendClubDbContext.cs",
+              "DocumentMoniker": "D:\\Programming\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Contexts\\DendClubDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Contexts\\DendClubDbContext.cs",
+              "ToolTip": "D:\\Programming\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Contexts\\DendClubDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Development\\Hoxmed\\DendClub-Server\\DendClub\\DendClub.Persistence\\Contexts\\DendClubDbContext.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:01:43.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260629095211_identity.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260629095211_identity.cs",
+              "RelativeDocumentMoniker": "EduHome\\Migrations\\20260629095211_identity.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260629095211_identity.cs",
+              "RelativeToolTip": "EduHome\\Migrations\\20260629095211_identity.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:52:12.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CourseGetDTO.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseGetDTO.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\Course\\CourseGetDTO.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseGetDTO.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\Course\\CourseGetDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wBAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T08:48:03.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CourseCreatDTO.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\Course\\CourseCreatDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T08:44:24.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CourseUpdateDTO.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\Course\\CourseUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T08:50:34.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
               "Title": "ViewType.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Enums\\ViewType.cs",
               "RelativeDocumentMoniker": "EduHome\\Enums\\ViewType.cs",
@@ -196,20 +607,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\appsettings.json",
-              "RelativeDocumentMoniker": "EduHome\\appsettings.json",
-              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\appsettings.json",
-              "RelativeToolTip": "EduHome\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-27T08:10:20.241Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 30,
               "Title": "CategoryService.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\CategoryService.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\CategoryService.cs",
@@ -222,20 +620,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 32,
               "Title": "ICategoryService.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\ICategoryService.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Interfaces\\ICategoryService.cs",
               "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Interfaces\\ICategoryService.cs",
               "RelativeToolTip": "EduHome\\Services\\Interfaces\\ICategoryService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAEBUwAoAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-27T08:10:08.056Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 31,
               "Title": "CategoriesController.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\CategoriesController.cs",
               "RelativeDocumentMoniker": "EduHome\\Controllers\\CategoriesController.cs",
@@ -248,7 +646,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 34,
               "Title": "20260627081622_postgre.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260627081622_postgre.cs",
               "RelativeDocumentMoniker": "EduHome\\Migrations\\20260627081622_postgre.cs",
@@ -261,20 +659,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 35,
               "Title": "20260627081342_postgre.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260627081342_postgre.cs",
               "RelativeDocumentMoniker": "EduHome\\Migrations\\20260627081342_postgre.cs",
               "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Migrations\\20260627081342_postgre.cs",
               "RelativeToolTip": "EduHome\\Migrations\\20260627081342_postgre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T08:13:42.761Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-27T08:13:42.761Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 36,
               "Title": "CourseFeatureService.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\CourseFeatureService.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\CourseFeatureService.cs",
@@ -287,7 +683,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 37,
               "Title": "TeacherService.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\TeacherService.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\TeacherService.cs",
@@ -300,7 +696,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 38,
               "Title": "BlogService.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\BlogService.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\BlogService.cs",
@@ -313,20 +709,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Program.cs",
-              "RelativeDocumentMoniker": "EduHome\\Program.cs",
-              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Program.cs",
-              "RelativeToolTip": "EduHome\\Program.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAACcAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T08:12:09.965Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 40,
               "Title": "CategoryGetDTO.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Category\\CategoryGetDTO.cs",
               "RelativeDocumentMoniker": "EduHome\\DTOS\\Category\\CategoryGetDTO.cs",
@@ -339,7 +722,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 41,
               "Title": "CategoryCreateDTO.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Category\\CategoryCreateDTO.cs",
               "RelativeDocumentMoniker": "EduHome\\DTOS\\Category\\CategoryCreateDTO.cs",
@@ -352,7 +735,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 39,
               "Title": "CategoryUpdateDTO.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Category\\CategoryUpdateDTO.cs",
               "RelativeDocumentMoniker": "EduHome\\DTOS\\Category\\CategoryUpdateDTO.cs",
@@ -365,20 +748,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ApiResponse.cs",
-              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Responses\\ApiResponse.cs",
-              "RelativeDocumentMoniker": "EduHome\\DTOS\\Responses\\ApiResponse.cs",
-              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Responses\\ApiResponse.cs",
-              "RelativeToolTip": "EduHome\\DTOS\\Responses\\ApiResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T08:10:08.056Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 47,
               "Title": "SliderUpdateDTO.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\DTOS\\Slider\\SliderUpdateDTO.cs",
               "RelativeDocumentMoniker": "EduHome\\DTOS\\Slider\\SliderUpdateDTO.cs",
@@ -391,7 +761,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 43,
               "Title": "SliderController.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\SliderController.cs",
               "RelativeDocumentMoniker": "EduHome\\Controllers\\SliderController.cs",
@@ -404,7 +774,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 42,
               "Title": "SliderServive.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\SliderServive.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\SliderServive.cs",
@@ -417,20 +787,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 44,
               "Title": "BlogController.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\BlogController.cs",
               "RelativeDocumentMoniker": "EduHome\\Controllers\\BlogController.cs",
               "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\BlogController.cs",
               "RelativeToolTip": "EduHome\\Controllers\\BlogController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAIBJwC4AAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAEBdwC4AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-27T08:10:08.101Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 45,
               "Title": "EventController.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Controllers\\EventController.cs",
               "RelativeDocumentMoniker": "EduHome\\Controllers\\EventController.cs",
@@ -443,7 +813,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 46,
               "Title": "EventService.cs",
               "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EduHome\\EduHome\\Services\\Implaments\\EventService.cs",
               "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\EventService.cs",

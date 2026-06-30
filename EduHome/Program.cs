@@ -1,7 +1,10 @@
 using EduHome.Data;
+using EduHome.Models.BaseModels;
 using EduHome.Services.Implaments;
 using EduHome.Services.Interfaces;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Caching.Memory;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -29,6 +32,14 @@ builder.Services.AddScoped<IHobbyService, HobbyService>();
 
 builder.Services.AddScoped<ISkillService, SkillService>();
 
+builder.Services.AddScoped<IRoleService, RoleService>();
+
+builder.Services.AddScoped<IAccountService, AccountService>();
+
+builder.Services.AddScoped<IEmailService, EmailService>();
+builder.Services.AddScoped<IOtpService, OtpService>();
+builder.Services.AddScoped<IMemoryCache, MemoryCache>();
+
 // Add services to the container.
 
 builder.Services.AddControllers();
@@ -38,6 +49,10 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddDbContext<AppDbContext>(opt =>
 opt.UseNpgsql(builder.Configuration.GetConnectionString("Leyla")));
+
+builder.Services.AddIdentity<BaseUser, IdentityRole>()
+    .AddEntityFrameworkStores<AppDbContext>()
+    .AddDefaultTokenProviders();
 
 
 var app = builder.Build();
