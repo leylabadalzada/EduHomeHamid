@@ -1,0 +1,13 @@
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\bin\Debug\net8.0\EduHome.Domain.deps.json
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\bin\Debug\net8.0\EduHome.Domain.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\bin\Debug\net8.0\EduHome.Domain.pdb
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.csproj.AssemblyReference.cache
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.AssemblyInfoInputs.cache
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.AssemblyInfo.cs
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.csproj.CoreCompileInputs.cache
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.sourcelink.json
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\refint\EduHome.Domain.dll
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\EduHome.Domain.pdb
+D:\Programming\Teaching\CodeAcademy\Practices\EduHome\EduHome.Domain\obj\Debug\net8.0\ref\EduHome.Domain.dll

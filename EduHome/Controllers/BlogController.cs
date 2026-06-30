@@ -1,7 +1,6 @@
 ﻿using EduHome.DTOS.Blog;
-using EduHome.DTOS.Course;
 using EduHome.Services.Interfaces;
-using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace EduHome.Controllers
@@ -28,6 +27,7 @@ namespace EduHome.Controllers
         }
 
         [HttpGet]
+        [Authorize(Roles = "user")]
         public async Task<IActionResult> GetAll()
         {
             var result = await _service.GetAllAsync();
@@ -35,6 +35,7 @@ namespace EduHome.Controllers
         }
 
         [HttpGet("{id}")]
+        [Authorize(Roles = "admin")]
         public async Task<IActionResult> GetById(Guid id)
         {
             var result = await _service.GetByID(id);

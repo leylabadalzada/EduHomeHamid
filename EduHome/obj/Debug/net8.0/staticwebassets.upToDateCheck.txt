@@ -1,12 +1,16 @@
 wwwroot\images\blog\2ef33763-96fc-420e-883d-5df671d81f55Download AI generated Beach With Pink Flowers for free.jpg
 wwwroot\images\blog\7c37fb38-565f-420b-93b2-494b9085b3a3indir (15).jpg
+wwwroot\images\blog\caab6e73-f026-46cf-802d-9588c6254bd0Screenshot 2026-05-01 022809.png
 wwwroot\images\course\0c81b136-4bdc-44cd-b58a-51b3eb46a23bwww.png
 wwwroot\images\course\0d4e8708-76f8-488e-a8c3-4e7cf32f2f84savedWallpaper.jpg
 wwwroot\images\course\16bc3a69-6d90-4489-87cf-b211093bb016www.png
+wwwroot\images\course\315b799d-9b3f-44c9-b5e7-15eeacb8f2d7Screenshot 2026-02-05 153533.png
+wwwroot\images\course\40c13181-1c33-4643-ae75-055924b689d5Screenshot 2026-02-12 220645.png
 wwwroot\images\course\432a646e-eb6c-4a5f-858a-f7a409cc56bcwww.png
 wwwroot\images\course\6097c56c-03f0-4b6c-b166-7060dfcbfeecsavedWallpaper.jpg
 wwwroot\images\course\60edbf73-b370-49f6-a7bb-985fa2b976ccsavedWallpaper.jpg
 wwwroot\images\course\69907481-7a3d-48a1-a226-245916ebdc21savedWallpaper.jpg
+wwwroot\images\course\72c1d846-045f-458c-9799-f0060182b869Screenshot 2026-02-05 153533.png
 wwwroot\images\course\a334fd8c-4a86-4682-974b-cf87ece22418savedWallpaper.jpg
 wwwroot\images\course\bc8275ce-8493-4b7d-a128-ad1d9b057f44Screenshot 2026-04-23 001543.png
 wwwroot\images\course\c1329df6-8cb3-41a7-9666-6121f8182015Ekran görüntüsü 2025-09-02 020043.png
@@ -16,15 +20,20 @@ wwwroot\images\event\3c9e846e-edaa-4fac-a058-4da97529c88ee119923d-606a-4156-83c7
 wwwroot\images\event\43be126f-628f-46df-a59c-fd3bd4692356e119923d-606a-4156-83c7-6277e7d857f3.jpg
 wwwroot\images\slider\14d71338-0f84-4675-9ae3-5e28c691352b🎀.jpg
 wwwroot\images\slider\6c22b9cc-28de-4158-8a9c-849c2e393c5eDownload AI generated Beach With Pink Flowers for free.jpg
+wwwroot\images\teacher\1379b3b6-981d-4d21-ae42-04e8ff6ca7e8Screenshot 2026-05-01 022809.png
 wwwroot\images\teacher\16274377-3557-4301-ad61-f4f9fbab74c6indir.jpeg
 wwwroot\images\teacher\3865e1fc-c1d8-4ef0-8de9-2d4a5ff703c2savedWallpaper.jpg
-wwwroot\images\course\315b799d-9b3f-44c9-b5e7-15eeacb8f2d7Screenshot 2026-02-05 153533.png
-wwwroot\images\course\40c13181-1c33-4643-ae75-055924b689d5Screenshot 2026-02-12 220645.png
-wwwroot\images\course\72c1d846-045f-458c-9799-f0060182b869Screenshot 2026-02-05 153533.png
-wwwroot\images\users\ba320a0d-dee6-4988-b152-33373d5cb2a7Screenshot 2026-02-05 153533.png
-wwwroot\images\users\af76ee0a-3ccb-45a1-a2a4-5a6618cbb821Screenshot 2026-02-26 153405.png
-wwwroot\images\users\d609815e-9bc2-43c1-b13f-9b4b429c021dScreenshot 2026-02-05 153533.png
+wwwroot\images\users\046ea3d4-e347-4d1a-88f5-2c7d4352d562Screenshot 2026-02-05 153533.png
+wwwroot\images\users\1211fd1c-69ba-4b7f-836c-cf26fb67089aScreenshot 2026-02-12 220650.png
+wwwroot\images\users\43df3d0f-1a7f-4c9f-a7e9-11e1c102c23bScreenshot 2026-02-05 153533.png
+wwwroot\images\users\497026ac-ce06-4cd4-8235-67e3ee4d316dScreenshot 2026-05-01 024706.png
+wwwroot\images\users\5035637b-c1c5-4f2d-b733-9ba68fa07de7Screenshot 2026-05-01 022809.png
+wwwroot\images\users\72f9e339-e1e8-4164-91ac-8143fa5a961bScreenshot 2026-05-01 022809.png
 wwwroot\images\users\76fe9b6a-62e3-41cb-955e-fe9b186e3b5fScreenshot 2026-02-26 153405.png
-wwwroot\images\users\dc34546f-1a7d-4e90-98ed-8640f5ded6b1Screenshot 2026-02-26 153405.png
 wwwroot\images\users\879990c2-95df-4d0b-b7c8-20a2a30b72f3Screenshot 2026-02-12 220645.png
+wwwroot\images\users\96bf5d82-0786-4c12-98ed-78d79eac590aScreenshot 2026-02-26 162148.png
+wwwroot\images\users\af76ee0a-3ccb-45a1-a2a4-5a6618cbb821Screenshot 2026-02-26 153405.png
+wwwroot\images\users\ba320a0d-dee6-4988-b152-33373d5cb2a7Screenshot 2026-02-05 153533.png
+wwwroot\images\users\d609815e-9bc2-43c1-b13f-9b4b429c021dScreenshot 2026-02-05 153533.png
 wwwroot\images\users\d9494c50-95e1-4a89-bfd7-a4f712423fcfScreenshot 2026-02-12 220645.png
+wwwroot\images\users\dc34546f-1a7d-4e90-98ed-8640f5ded6b1Screenshot 2026-02-26 153405.png

@@ -10,6 +10,8 @@
     <PackageReference Include="FluentValidation" Version="12.1.1" />
     <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
     <PackageReference Include="MailKit" Version="4.17.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Core" Version="2.3.11" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.28" />
     <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.28" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.28" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.28">
@@ -27,6 +29,12 @@
     <Folder Include="wwwroot\images\users\" />
     <Folder Include="wwwroot\images\slider\" />
     <Folder Include="wwwroot\images\teacher\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EduHome.Application\EduHome.Application.csproj" />
+    <ProjectReference Include="..\EduHome.Infrastructure\EduHome.Infrastructure.csproj" />
+    <ProjectReference Include="..\EduHome.Persistence\EduHome.Persistence.csproj" />
   </ItemGroup>
 
 </Project>
